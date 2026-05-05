@@ -1,0 +1,16 @@
+# Dados (Nunca subir dados brutos ou processados)
+data/
+*.csv
+*.parquet
+*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Spark/Hadoop
+.sparkmagic/
+metastore_db/
+derby.log
